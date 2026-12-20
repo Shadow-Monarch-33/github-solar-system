@@ -3,7 +3,7 @@
 Solar system for @Shadow-Monarch-33
 </title>
 <desc id="solar-desc">
-An animated orbit of 8 public repositories across 3 programming languages.
+An animated orbit of 9 public repositories across 3 programming languages.
 </desc>
 <defs>
 <radialGradient id="sunGlow" cx="0.5" cy="0.5" r="0.5">
@@ -36,26 +36,26 @@ An animated orbit of 8 public repositories across 3 programming languages.
 <rect x="0" y="0" width="1200" height="675" rx="16" ry="16"/>
 </clipPath>
 <radialGradient id="pg0" cx="0.35" cy="0.30" r="0.78">
-<stop offset="0" stop-color="#b2c9dd"/>
-<stop offset="0.46" stop-color="#457dac"/>
-<stop offset="0.82" stop-color="#3572A5"/>
-<stop offset="1" stop-color="#0f202e"/>
-</radialGradient>
-<radialGradient id="ph0" cx="0.5" cy="0.5" r="0.5">
-<stop offset="0" stop-color="#3572A5" stop-opacity="0.34"/>
-<stop offset="0.65" stop-color="#3572A5" stop-opacity="0.10"/>
-<stop offset="1" stop-color="#3572A5" stop-opacity="0"/>
-</radialGradient>
-<radialGradient id="pg1" cx="0.35" cy="0.30" r="0.78">
 <stop offset="0" stop-color="#b1cce9"/>
 <stop offset="0.46" stop-color="#4183cb"/>
 <stop offset="0.82" stop-color="#3178C6"/>
 <stop offset="1" stop-color="#0e2237"/>
 </radialGradient>
-<radialGradient id="ph1" cx="0.5" cy="0.5" r="0.5">
+<radialGradient id="ph0" cx="0.5" cy="0.5" r="0.5">
 <stop offset="0" stop-color="#3178C6" stop-opacity="0.34"/>
 <stop offset="0.65" stop-color="#3178C6" stop-opacity="0.10"/>
 <stop offset="1" stop-color="#3178C6" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="pg1" cx="0.35" cy="0.30" r="0.78">
+<stop offset="0" stop-color="#b2c9dd"/>
+<stop offset="0.46" stop-color="#457dac"/>
+<stop offset="0.82" stop-color="#3572A5"/>
+<stop offset="1" stop-color="#0f202e"/>
+</radialGradient>
+<radialGradient id="ph1" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#3572A5" stop-opacity="0.34"/>
+<stop offset="0.65" stop-color="#3572A5" stop-opacity="0.10"/>
+<stop offset="1" stop-color="#3572A5" stop-opacity="0"/>
 </radialGradient>
 <radialGradient id="pg2" cx="0.35" cy="0.30" r="0.78">
 <stop offset="0" stop-color="#c9a6a6"/>
@@ -246,9 +246,9 @@ An animated orbit of 8 public repositories across 3 programming languages.
 </g>
 <circle cx="600" cy="337.5" r="113.4" fill="url(#sunGlow)"/>
 <g class="orbits" fill="none">
-<ellipse cx="600" cy="337.5" rx="180.68" ry="84.43" stroke="#dbeafe" stroke-width="1.4" stroke-opacity="0.58" stroke-dasharray="0.1 6.5" stroke-linecap="round"/>
-<ellipse cx="600" cy="337.5" rx="336.92" ry="157.44" stroke="#dbeafe" stroke-width="1.4" stroke-opacity="0.58" stroke-dasharray="0.1 6.5" stroke-linecap="round"/>
-<ellipse cx="600" cy="337.5" rx="462.6" ry="216.17" stroke="#dbeafe" stroke-width="1.4" stroke-opacity="0.58" stroke-dasharray="0.1 6.5" stroke-linecap="round"/>
+<ellipse cx="600" cy="337.5" rx="186.12" ry="86.97" stroke="#dbeafe" stroke-width="1.4" stroke-opacity="0.58" stroke-dasharray="0.1 6.5" stroke-linecap="round"/>
+<ellipse cx="600" cy="337.5" rx="342.44" ry="160.02" stroke="#dbeafe" stroke-width="1.4" stroke-opacity="0.58" stroke-dasharray="0.1 6.5" stroke-linecap="round"/>
+<ellipse cx="600" cy="337.5" rx="462.54" ry="216.14" stroke="#dbeafe" stroke-width="1.4" stroke-opacity="0.58" stroke-dasharray="0.1 6.5" stroke-linecap="round"/>
 </g>
 <circle cx="600" cy="337.5" r="40.5" fill="url(#sunFallback)"/>
 <g clip-path="url(#avatarClip)">
@@ -264,112 +264,197 @@ SOLAR SYSTEM · @Shadow-Monarch-33
 planets = languages · moons = repos · comets = recent pushes
 </text>
 <g class="animated">
-<a href="https://github.com/Shadow-Monarch-33?tab=repositories&amp;language=python" target="_blank" rel="noopener">
-<g class="planet-motion" transform="translate(564.61 254.71)">
-<animateMotion path="M 0 0 A 180.64 84.43 0 0 0 70.79 165.58 A 180.64 84.43 0 0 0 0 0" dur="50.22s" begin="-30.58s" repeatCount="indefinite" fill="freeze"/>
-<title>
-Python
-</title>
-<circle r="27.96" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.07"/>
-<a href="https://github.com/Shadow-Monarch-33/github-solar-system" target="_blank" rel="noopener">
-<g class="moon-motion" transform="translate(-25.44 -11.59)">
-<animateMotion path="M 0 0 A 27.96 27.96 0 0 1 50.89 23.18 A 27.96 27.96 0 0 1 0 0" dur="16.72s" begin="-16.46s" repeatCount="indefinite" fill="freeze"/>
-<title>
-github-solar-system
-</title>
-<circle r="2.88" fill="#d1dfeb" fill-opacity="0.28"/>
-<circle r="1.25" fill="#d1dfeb" stroke="#e6edf4" stroke-width="0.6" stroke-opacity="0.85"/>
-<circle cx="-0.35" cy="-0.38" r="0.43" fill="#ffffff" fill-opacity="0.85"/>
-</g></a>
-<a href="https://github.com/Shadow-Monarch-33/Axiom-Generative-LLM-Client" target="_blank" rel="noopener">
-<g class="moon-motion" transform="translate(11.75 -25.37)">
-<animateMotion path="M 0 0 A 27.96 27.96 0 0 0 -23.5 50.74 A 27.96 27.96 0 0 0 0 0" dur="16.72s" begin="-6s" repeatCount="indefinite" fill="freeze"/>
-<title>
-Axiom-Generative-LLM-Client
-</title>
-<circle r="2.42" fill="#d1dfeb" fill-opacity="0.28"/>
-<circle r="1.05" fill="#d1dfeb" stroke="#e6edf4" stroke-width="0.6" stroke-opacity="0.85"/>
-<circle cx="-0.29" cy="-0.32" r="0.36" fill="#ffffff" fill-opacity="0.85"/>
-</g></a>
-<circle r="49.22" fill="url(#ph0)"/>
-<circle r="21.4" fill="url(#pg0)" stroke="#6895bc" stroke-width="0.7" stroke-opacity="0.32"/>
-<ellipse cx="-5.78" cy="-7.06" rx="7.28" ry="4.28" fill="#ffffff" fill-opacity="0.22"/>
-<path d="M -19.69 4.71 A 21.4 21.4 0 0 0 19.69 4.28" fill="none" stroke="#0d1b28" stroke-width="0.7" stroke-opacity="0.55"/>
-<g class="planet-logo" transform="translate(-12.30 -12.30) scale(1.0254)"><path d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088" fill="#ffffff" fill-opacity="0.95"/></g>
-<a href="https://github.com/Shadow-Monarch-33/Casefile-042" target="_blank" rel="noopener">
-<g class="moon-motion" transform="translate(25.25 12)">
-<animateMotion path="M 0 0 A 27.96 27.96 0 0 1 -50.5 -24.01 A 27.96 27.96 0 0 1 0 0" dur="16.72s" begin="-2.99s" repeatCount="indefinite" fill="freeze"/>
-<title>
-Casefile-042
-</title>
-<circle r="2.42" fill="#d1dfeb" fill-opacity="0.28"/>
-<circle r="1.05" fill="#d1dfeb" stroke="#e6edf4" stroke-width="0.6" stroke-opacity="0.85"/>
-<circle cx="-0.29" cy="-0.32" r="0.36" fill="#ffffff" fill-opacity="0.85"/>
-</g></a>
-<a href="https://github.com/Shadow-Monarch-33/Web-Scraper" target="_blank" rel="noopener">
-<g class="moon-motion" transform="translate(-14 24.2)">
-<animateMotion path="M 0 0 A 27.96 27.96 0 0 0 28 -48.4 A 27.96 27.96 0 0 0 0 0" dur="16.72s" begin="-9.04s" repeatCount="indefinite" fill="freeze"/>
-<title>
-Web-Scraper
-</title>
-<circle r="2.42" fill="#d1dfeb" fill-opacity="0.28"/>
-<circle r="1.05" fill="#d1dfeb" stroke="#e6edf4" stroke-width="0.6" stroke-opacity="0.85"/>
-<circle cx="-0.29" cy="-0.32" r="0.36" fill="#ffffff" fill-opacity="0.85"/>
-</g></a>
-<text x="0" y="35.89" text-anchor="middle" font-size="12.2" font-weight="600" letter-spacing="0.4" fill="#ffffff" paint-order="stroke" stroke="#000000" stroke-width="2.93" stroke-linejoin="round" stroke-linecap="round">
-Python
-</text>
-</g></a>
 <a href="https://github.com/Shadow-Monarch-33?tab=repositories&amp;language=typescript" target="_blank" rel="noopener">
-<g class="planet-motion" transform="translate(897.03 411.75)">
-<animateMotion path="M 0 0 A 336.84 157.44 0 0 1 -594.05 -148.5 A 336.84 157.44 0 0 1 0 0" dur="64.08s" begin="-42.98s" repeatCount="indefinite" fill="freeze"/>
+<g class="planet-motion" transform="translate(593.96 250.57)">
+<animateMotion path="M 0 0 A 186.08 86.97 0 0 1 12.09 173.85 A 186.08 86.97 0 0 1 0 0" dur="54.55s" begin="-36.59s" repeatCount="indefinite" fill="freeze"/>
 <title>
 TypeScript
 </title>
-<circle r="23.49" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.07"/>
+<circle r="30.34" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.07"/>
+<a href="https://github.com/Shadow-Monarch-33/A-Perm-Public" target="_blank" rel="noopener">
+<g class="moon-motion" transform="translate(-28.72 -9.79)">
+<animateMotion path="M 0 0 A 30.34 30.34 0 0 1 57.44 19.58 A 30.34 30.34 0 0 1 0 0" dur="20.82s" begin="-6.71s" repeatCount="indefinite" fill="freeze"/>
+<title>
+A-Perm-Public
+</title>
+<circle r="2.62" fill="#d0e0f2" fill-opacity="0.28"/>
+<circle r="1.14" fill="#d0e0f2" stroke="#e5eef8" stroke-width="0.6" stroke-opacity="0.85"/>
+<circle cx="-0.32" cy="-0.34" r="0.39" fill="#ffffff" fill-opacity="0.85"/>
+</g></a>
+<circle r="53.45" fill="url(#ph0)"/>
+<circle r="23.24" fill="url(#pg0)" stroke="#649ad4" stroke-width="0.7" stroke-opacity="0.32"/>
+<ellipse cx="-6.27" cy="-7.67" rx="7.9" ry="4.65" fill="#ffffff" fill-opacity="0.22"/>
+<path d="M -21.38 5.11 A 23.24 23.24 0 0 0 21.38 4.65" fill="none" stroke="#0c1d30" stroke-width="0.7" stroke-opacity="0.55"/>
+<g class="planet-logo" transform="translate(-13.36 -13.36) scale(1.1136)"><path d="M1.125 0C.502 0 0 .502 0 1.125v21.75C0 23.498.502 24 1.125 24h21.75c.623 0 1.125-.502 1.125-1.125V1.125C24 .502 23.498 0 22.875 0zm17.363 9.75c.612 0 1.154.037 1.627.111a6.38 6.38 0 0 1 1.306.34v2.458a3.95 3.95 0 0 0-.643-.361 5.093 5.093 0 0 0-.717-.26 5.453 5.453 0 0 0-1.426-.2c-.3 0-.573.028-.819.086a2.1 2.1 0 0 0-.623.242c-.17.104-.3.229-.393.374a.888.888 0 0 0-.14.49c0 .196.053.373.156.529.104.156.252.304.443.444s.423.276.696.41c.273.135.582.274.926.416.47.197.892.407 1.266.628.374.222.695.473.963.753.268.279.472.598.614.957.142.359.214.776.214 1.253 0 .657-.125 1.21-.373 1.656a3.033 3.033 0 0 1-1.012 1.085 4.38 4.38 0 0 1-1.487.596c-.566.12-1.163.18-1.79.18a9.916 9.916 0 0 1-1.84-.164 5.544 5.544 0 0 1-1.512-.493v-2.63a5.033 5.033 0 0 0 3.237 1.2c.333 0 .624-.03.872-.09.249-.06.456-.144.623-.25.166-.108.29-.234.373-.38a1.023 1.023 0 0 0-.074-1.089 2.12 2.12 0 0 0-.537-.5 5.597 5.597 0 0 0-.807-.444 27.72 27.72 0 0 0-1.007-.436c-.918-.383-1.602-.852-2.053-1.405-.45-.553-.676-1.222-.676-2.005 0-.614.123-1.141.369-1.582.246-.441.58-.804 1.004-1.089a4.494 4.494 0 0 1 1.47-.629 7.536 7.536 0 0 1 1.77-.201zm-15.113.188h9.563v2.166H9.506v9.646H6.789v-9.646H3.375z" fill="#ffffff" fill-opacity="0.95"/></g>
 <a href="https://github.com/Shadow-Monarch-33/PlateCost" target="_blank" rel="noopener">
-<g class="moon-motion" transform="translate(-22.4 -7.09)">
-<animateMotion path="M 0 0 A 23.49 23.49 0 0 1 44.79 14.18 A 23.49 23.49 0 0 1 0 0" dur="20.82s" begin="-14.07s" repeatCount="indefinite" fill="freeze"/>
+<g class="moon-motion" transform="translate(28.93 9.16)">
+<animateMotion path="M 0 0 A 30.34 30.34 0 0 0 -57.85 -18.31 A 30.34 30.34 0 0 0 0 0" dur="20.82s" begin="-14.07s" repeatCount="indefinite" fill="freeze"/>
 <title>
 PlateCost
 </title>
-<circle r="2.42" fill="#d0e0f2" fill-opacity="0.28"/>
-<circle r="1.05" fill="#d0e0f2" stroke="#e5eef8" stroke-width="0.6" stroke-opacity="0.85"/>
-<circle cx="-0.29" cy="-0.32" r="0.36" fill="#ffffff" fill-opacity="0.85"/>
+<circle r="2.62" fill="#d0e0f2" fill-opacity="0.28"/>
+<circle r="1.14" fill="#d0e0f2" stroke="#e5eef8" stroke-width="0.6" stroke-opacity="0.85"/>
+<circle cx="-0.32" cy="-0.34" r="0.39" fill="#ffffff" fill-opacity="0.85"/>
 </g></a>
-<circle r="38.94" fill="url(#ph1)"/>
-<circle r="16.93" fill="url(#pg1)" stroke="#649ad4" stroke-width="0.7" stroke-opacity="0.32"/>
-<ellipse cx="-4.57" cy="-5.59" rx="5.76" ry="3.39" fill="#ffffff" fill-opacity="0.22"/>
-<path d="M -15.58 3.72 A 16.93 16.93 0 0 0 15.58 3.39" fill="none" stroke="#0c1d30" stroke-width="0.7" stroke-opacity="0.55"/>
-<g class="planet-logo" transform="translate(-9.73 -9.73) scale(0.8112)"><path d="M1.125 0C.502 0 0 .502 0 1.125v21.75C0 23.498.502 24 1.125 24h21.75c.623 0 1.125-.502 1.125-1.125V1.125C24 .502 23.498 0 22.875 0zm17.363 9.75c.612 0 1.154.037 1.627.111a6.38 6.38 0 0 1 1.306.34v2.458a3.95 3.95 0 0 0-.643-.361 5.093 5.093 0 0 0-.717-.26 5.453 5.453 0 0 0-1.426-.2c-.3 0-.573.028-.819.086a2.1 2.1 0 0 0-.623.242c-.17.104-.3.229-.393.374a.888.888 0 0 0-.14.49c0 .196.053.373.156.529.104.156.252.304.443.444s.423.276.696.41c.273.135.582.274.926.416.47.197.892.407 1.266.628.374.222.695.473.963.753.268.279.472.598.614.957.142.359.214.776.214 1.253 0 .657-.125 1.21-.373 1.656a3.033 3.033 0 0 1-1.012 1.085 4.38 4.38 0 0 1-1.487.596c-.566.12-1.163.18-1.79.18a9.916 9.916 0 0 1-1.84-.164 5.544 5.544 0 0 1-1.512-.493v-2.63a5.033 5.033 0 0 0 3.237 1.2c.333 0 .624-.03.872-.09.249-.06.456-.144.623-.25.166-.108.29-.234.373-.38a1.023 1.023 0 0 0-.074-1.089 2.12 2.12 0 0 0-.537-.5 5.597 5.597 0 0 0-.807-.444 27.72 27.72 0 0 0-1.007-.436c-.918-.383-1.602-.852-2.053-1.405-.45-.553-.676-1.222-.676-2.005 0-.614.123-1.141.369-1.582.246-.441.58-.804 1.004-1.089a4.494 4.494 0 0 1 1.47-.629 7.536 7.536 0 0 1 1.77-.201zm-15.113.188h9.563v2.166H9.506v9.646H6.789v-9.646H3.375z" fill="#ffffff" fill-opacity="0.95"/></g>
-<text x="0" y="29.86" text-anchor="middle" font-size="12.2" font-weight="600" letter-spacing="0.4" fill="#ffffff" paint-order="stroke" stroke="#000000" stroke-width="2.93" stroke-linejoin="round" stroke-linecap="round">
+<text x="0" y="38.24" text-anchor="middle" font-size="12.2" font-weight="600" letter-spacing="0.4" fill="#ffffff" paint-order="stroke" stroke="#000000" stroke-width="2.93" stroke-linejoin="round" stroke-linecap="round">
 TypeScript
 </text>
 </g></a>
+<a href="https://github.com/Shadow-Monarch-33?tab=repositories&amp;language=python" target="_blank" rel="noopener">
+<g class="planet-motion" transform="translate(924.28 388.8)">
+<animateMotion path="M 0 0 A 342.36 160.02 0 0 0 -648.57 -102.61 A 342.36 160.02 0 0 0 0 0" dur="60.45s" begin="-36.81s" repeatCount="indefinite" fill="freeze"/>
+<title>
+Python
+</title>
+<circle r="19.3" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.07"/>
+<a href="https://github.com/Shadow-Monarch-33/github-solar-system" target="_blank" rel="noopener">
+<g class="moon-motion" transform="translate(-17.56 -8)">
+<animateMotion path="M 0 0 A 19.3 19.3 0 0 1 35.13 16 A 19.3 19.3 0 0 1 0 0" dur="16.72s" begin="-16.46s" repeatCount="indefinite" fill="freeze"/>
+<title>
+github-solar-system
+</title>
+<circle r="3.13" fill="#d1dfeb" fill-opacity="0.28"/>
+<circle r="1.36" fill="#d1dfeb" stroke="#e6edf4" stroke-width="0.6" stroke-opacity="0.85"/>
+<circle cx="-0.38" cy="-0.41" r="0.46" fill="#ffffff" fill-opacity="0.85"/>
+</g></a>
+<a href="https://github.com/Shadow-Monarch-33/Axiom-Generative-LLM-Client" target="_blank" rel="noopener">
+<g class="moon-motion" transform="translate(8.11 -17.51)">
+<animateMotion path="M 0 0 A 19.3 19.3 0 0 0 -16.22 35.03 A 19.3 19.3 0 0 0 0 0" dur="16.72s" begin="-6s" repeatCount="indefinite" fill="freeze"/>
+<title>
+Axiom-Generative-LLM-Client
+</title>
+<circle r="2.62" fill="#d1dfeb" fill-opacity="0.28"/>
+<circle r="1.14" fill="#d1dfeb" stroke="#e6edf4" stroke-width="0.6" stroke-opacity="0.85"/>
+<circle cx="-0.32" cy="-0.34" r="0.39" fill="#ffffff" fill-opacity="0.85"/>
+</g></a>
+<circle r="28.06" fill="url(#ph1)"/>
+<circle r="12.2" fill="url(#pg1)" stroke="#6895bc" stroke-width="0.7" stroke-opacity="0.32"/>
+<ellipse cx="-3.29" cy="-4.03" rx="4.15" ry="2.44" fill="#ffffff" fill-opacity="0.22"/>
+<path d="M -11.22 2.68 A 12.2 12.2 0 0 0 11.22 2.44" fill="none" stroke="#0d1b28" stroke-width="0.7" stroke-opacity="0.55"/>
+<g class="planet-logo" transform="translate(-7.01 -7.01) scale(0.5846)"><path d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088" fill="#ffffff" fill-opacity="0.95"/></g>
+<a href="https://github.com/Shadow-Monarch-33/Casefile-042" target="_blank" rel="noopener">
+<g class="moon-motion" transform="translate(17.43 8.29)">
+<animateMotion path="M 0 0 A 19.3 19.3 0 0 1 -34.86 -16.57 A 19.3 19.3 0 0 1 0 0" dur="16.72s" begin="-2.99s" repeatCount="indefinite" fill="freeze"/>
+<title>
+Casefile-042
+</title>
+<circle r="2.62" fill="#d1dfeb" fill-opacity="0.28"/>
+<circle r="1.14" fill="#d1dfeb" stroke="#e6edf4" stroke-width="0.6" stroke-opacity="0.85"/>
+<circle cx="-0.32" cy="-0.34" r="0.39" fill="#ffffff" fill-opacity="0.85"/>
+</g></a>
+<a href="https://github.com/Shadow-Monarch-33/Web-Scraper" target="_blank" rel="noopener">
+<g class="moon-motion" transform="translate(-9.66 16.71)">
+<animateMotion path="M 0 0 A 19.3 19.3 0 0 0 19.33 -33.41 A 19.3 19.3 0 0 0 0 0" dur="16.72s" begin="-9.04s" repeatCount="indefinite" fill="freeze"/>
+<title>
+Web-Scraper
+</title>
+<circle r="2.62" fill="#d1dfeb" fill-opacity="0.28"/>
+<circle r="1.14" fill="#d1dfeb" stroke="#e6edf4" stroke-width="0.6" stroke-opacity="0.85"/>
+<circle cx="-0.32" cy="-0.34" r="0.39" fill="#ffffff" fill-opacity="0.85"/>
+</g></a>
+<text x="0" y="23.47" text-anchor="middle" font-size="10.88" font-weight="600" letter-spacing="0.4" fill="#ffffff" paint-order="stroke" stroke="#000000" stroke-width="2.61" stroke-linejoin="round" stroke-linecap="round">
+Python
+</text>
+</g></a>
 <a href="https://github.com/Shadow-Monarch-33?tab=repositories&amp;language=ruby" target="_blank" rel="noopener">
-<g class="planet-motion" transform="translate(203.92 449.11)">
-<animateMotion path="M 0 0 A 462.5 216.17 0 0 0 792.17 -223.22 A 462.5 216.17 0 0 0 0 0" dur="72.1s" begin="-37.66s" repeatCount="indefinite" fill="freeze"/>
+<g class="planet-motion" transform="translate(203.96 449.1)">
+<animateMotion path="M 0 0 A 462.45 216.14 0 0 0 792.08 -223.2 A 462.45 216.14 0 0 0 0 0" dur="72.1s" begin="-37.66s" repeatCount="indefinite" fill="freeze"/>
 <title>
 Ruby
 </title>
-<circle r="13.68" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.07"/>
-<circle r="16.38" fill="url(#ph2)"/>
-<circle r="7.12" fill="url(#pg2)" stroke="#945050" stroke-width="0.7" stroke-opacity="0.32"/>
-<ellipse cx="-1.92" cy="-2.35" rx="2.42" ry="1.42" fill="#ffffff" fill-opacity="0.22"/>
-<path d="M -6.55 1.57 A 7.12 7.12 0 0 0 6.55 1.42" fill="none" stroke="#1b0505" stroke-width="0.7" stroke-opacity="0.55"/>
-<g class="planet-logo" transform="translate(-4.09 -4.09) scale(0.3412)"><path d="M20.156.083c3.033.525 3.893 2.598 3.829 4.77L24 4.822 22.635 22.71 4.89 23.926h.016C3.433 23.864.15 23.729 0 19.139l1.645-3 2.819 6.586.503 1.172 2.805-9.144-.03.007.016-.03 9.255 2.956-1.396-5.431-.99-3.9 8.82-.569-.615-.51L16.5 2.114 20.159.073l-.003.01zM0 19.089zM5.13 5.073c3.561-3.533 8.157-5.621 9.922-3.84 1.762 1.777-.105 6.105-3.673 9.636-3.563 3.532-8.103 5.734-9.864 3.957-1.766-1.777.045-6.217 3.612-9.75l.003-.003z" fill="#ffffff" fill-opacity="0.95"/></g>
+<circle r="13.43" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.07"/>
+<circle r="14.56" fill="url(#ph2)"/>
+<circle r="6.33" fill="url(#pg2)" stroke="#945050" stroke-width="0.7" stroke-opacity="0.32"/>
+<ellipse cx="-1.71" cy="-2.09" rx="2.15" ry="1.27" fill="#ffffff" fill-opacity="0.22"/>
+<path d="M -5.82 1.39 A 6.33 6.33 0 0 0 5.82 1.27" fill="none" stroke="#1b0505" stroke-width="0.7" stroke-opacity="0.55"/>
+<g class="planet-logo" transform="translate(-3.64 -3.64) scale(0.3033)"><path d="M20.156.083c3.033.525 3.893 2.598 3.829 4.77L24 4.822 22.635 22.71 4.89 23.926h.016C3.433 23.864.15 23.729 0 19.139l1.645-3 2.819 6.586.503 1.172 2.805-9.144-.03.007.016-.03 9.255 2.956-1.396-5.431-.99-3.9 8.82-.569-.615-.51L16.5 2.114 20.159.073l-.003.01zM0 19.089zM5.13 5.073c3.561-3.533 8.157-5.621 9.922-3.84 1.762 1.777-.105 6.105-3.673 9.636-3.563 3.532-8.103 5.734-9.864 3.957-1.766-1.777.045-6.217 3.612-9.75l.003-.003z" fill="#ffffff" fill-opacity="0.95"/></g>
 <a href="https://github.com/Shadow-Monarch-33/Slack-Bot" target="_blank" rel="noopener">
-<g class="moon-motion" transform="translate(-5.74 12.42)">
-<animateMotion path="M 0 0 A 13.68 13.68 0 0 1 11.49 -24.84 A 13.68 13.68 0 0 1 0 0" dur="18.92s" begin="-10.75s" repeatCount="indefinite" fill="freeze"/>
+<g class="moon-motion" transform="translate(-5.64 12.19)">
+<animateMotion path="M 0 0 A 13.43 13.43 0 0 1 11.28 -24.38 A 13.43 13.43 0 0 1 0 0" dur="18.92s" begin="-10.75s" repeatCount="indefinite" fill="freeze"/>
 <title>
 Slack-Bot
 </title>
-<circle r="2.42" fill="#decaca" fill-opacity="0.28"/>
-<circle r="1.05" fill="#decaca" stroke="#ede2e2" stroke-width="0.6" stroke-opacity="0.85"/>
-<circle cx="-0.29" cy="-0.32" r="0.36" fill="#ffffff" fill-opacity="0.85"/>
+<circle r="2.62" fill="#decaca" fill-opacity="0.28"/>
+<circle r="1.14" fill="#decaca" stroke="#ede2e2" stroke-width="0.6" stroke-opacity="0.85"/>
+<circle cx="-0.32" cy="-0.34" r="0.39" fill="#ffffff" fill-opacity="0.85"/>
 </g></a>
-<text x="0" y="16.61" text-anchor="middle" font-size="8.85" font-weight="600" letter-spacing="0.4" fill="#ffffff" paint-order="stroke" stroke="#000000" stroke-width="2.12" stroke-linejoin="round" stroke-linecap="round">
+<text x="0" y="15.55" text-anchor="middle" font-size="8.53" font-weight="600" letter-spacing="0.4" fill="#ffffff" paint-order="stroke" stroke="#000000" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round">
 Ruby
+</text>
+</g></a>
+<a href="https://github.com/Shadow-Monarch-33/A-Perm-Public/commit/9937bfc7ff9cbef7034b3a6d008338f731e72262" target="_blank" rel="noopener">
+<g class="comet" transform="translate(-185.19 35.55)" opacity="0">
+<title>
+A-Perm-Public
+</title>
+<animateTransform attributeName="transform" type="translate" dur="26.6s" begin="0s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0;0.34;1" values="-185.19 35.55;-185.19 35.55;1260.09 672.29;1260.09 672.29"/>
+<animate attributeName="opacity" dur="26.6s" begin="0s" repeatCount="indefinite" keyTimes="0;0;0.04;0.3;0.34;1" values="0;0;1;1;0;0"/>
+<circle cx="-106.15" cy="-46.77" r="1.2" fill="#ffffff" fill-opacity="0.03"/>
+<circle cx="-91.51" cy="-40.32" r="1.5" fill="#ffffff" fill-opacity="0.05"/>
+<circle cx="-78.7" cy="-34.67" r="1.9" fill="#ffffff" fill-opacity="0.08"/>
+<circle cx="-65.89" cy="-29.03" r="2.3" fill="#ffffff" fill-opacity="0.12"/>
+<circle cx="-53.99" cy="-23.79" r="2.8" fill="#ffffff" fill-opacity="0.17"/>
+<circle cx="-43.01" cy="-18.95" r="3.3" fill="#ffffff" fill-opacity="0.23"/>
+<circle cx="-32.94" cy="-14.51" r="3.8" fill="#ffffff" fill-opacity="0.30"/>
+<circle cx="-23.79" cy="-10.48" r="4.3" fill="#ffffff" fill-opacity="0.39"/>
+<circle cx="-15.56" cy="-6.85" r="4.7" fill="#ffffff" fill-opacity="0.49"/>
+<circle cx="-9.15" cy="-4.03" r="5" fill="#ffffff" fill-opacity="0.60"/>
+<circle cx="-3.66" cy="-1.61" r="5.2" fill="#ffffff" fill-opacity="0.74"/>
+<circle r="16" fill="url(#cometGlow)"/>
+<circle r="5.0" fill="#ffffff" fill-opacity="0.92"/>
+<circle r="2.8" fill="#ffffff"/>
+<text x="15" y="4" text-anchor="start" font-size="9.8" font-weight="600" letter-spacing="0.4" fill="#ffffff" paint-order="stroke" stroke="#000000" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round">
+A-Perm-Public
+</text>
+</g></a>
+<a href="https://github.com/Shadow-Monarch-33/github-solar-system/commit/99812b9a5997b40b4ca73baaf3f0c2892e5f5a2c" target="_blank" rel="noopener">
+<g class="comet" transform="translate(-164.49 105.07)" opacity="0">
+<title>
+github-solar-system
+</title>
+<animateTransform attributeName="transform" type="translate" dur="26.6s" begin="0s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.13;0.47;1" values="-164.49 105.07;-164.49 105.07;1278.43 678.07;1278.43 678.07"/>
+<animate attributeName="opacity" dur="26.6s" begin="0s" repeatCount="indefinite" keyTimes="0;0.13;0.17;0.43;0.47;1" values="0;0;1;1;0;0"/>
+<circle cx="-107.81" cy="-42.81" r="1.2" fill="#ffffff" fill-opacity="0.03"/>
+<circle cx="-92.94" cy="-36.91" r="1.5" fill="#ffffff" fill-opacity="0.05"/>
+<circle cx="-79.93" cy="-31.74" r="1.9" fill="#ffffff" fill-opacity="0.08"/>
+<circle cx="-66.92" cy="-26.57" r="2.3" fill="#ffffff" fill-opacity="0.12"/>
+<circle cx="-54.83" cy="-21.78" r="2.8" fill="#ffffff" fill-opacity="0.17"/>
+<circle cx="-43.68" cy="-17.35" r="3.3" fill="#ffffff" fill-opacity="0.23"/>
+<circle cx="-33.46" cy="-13.29" r="3.8" fill="#ffffff" fill-opacity="0.30"/>
+<circle cx="-24.16" cy="-9.6" r="4.3" fill="#ffffff" fill-opacity="0.39"/>
+<circle cx="-15.8" cy="-6.27" r="4.7" fill="#ffffff" fill-opacity="0.49"/>
+<circle cx="-9.29" cy="-3.69" r="5" fill="#ffffff" fill-opacity="0.60"/>
+<circle cx="-3.72" cy="-1.48" r="5.2" fill="#ffffff" fill-opacity="0.74"/>
+<circle r="16" fill="url(#cometGlow)"/>
+<circle r="5.0" fill="#ffffff" fill-opacity="0.92"/>
+<circle r="2.8" fill="#ffffff"/>
+<text x="15" y="4" text-anchor="start" font-size="9.8" font-weight="600" letter-spacing="0.4" fill="#ffffff" paint-order="stroke" stroke="#000000" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round">
+github-solar-system
+</text>
+</g></a>
+<a href="https://github.com/Shadow-Monarch-33/A-Perm-Public/commit/df22c6e2a79eb10a90f1eacf1ea136aab068e388" target="_blank" rel="noopener">
+<g class="comet" transform="translate(-187.97 194.26)" opacity="0">
+<title>
+A-Perm-Public
+</title>
+<animateTransform attributeName="transform" type="translate" dur="26.6s" begin="0s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.26;0.6;1" values="-187.97 194.26;-187.97 194.26;1305.07 851.24;1305.07 851.24"/>
+<animate attributeName="opacity" dur="26.6s" begin="0s" repeatCount="indefinite" keyTimes="0;0.26;0.3;0.57;0.6;1" values="0;0;1;1;0;0"/>
+<circle cx="-106.18" cy="-46.72" r="1.2" fill="#ffffff" fill-opacity="0.03"/>
+<circle cx="-91.53" cy="-40.28" r="1.5" fill="#ffffff" fill-opacity="0.05"/>
+<circle cx="-78.72" cy="-34.64" r="1.9" fill="#ffffff" fill-opacity="0.08"/>
+<circle cx="-65.9" cy="-29" r="2.3" fill="#ffffff" fill-opacity="0.12"/>
+<circle cx="-54" cy="-23.76" r="2.8" fill="#ffffff" fill-opacity="0.17"/>
+<circle cx="-43.02" cy="-18.93" r="3.3" fill="#ffffff" fill-opacity="0.23"/>
+<circle cx="-32.95" cy="-14.5" r="3.8" fill="#ffffff" fill-opacity="0.30"/>
+<circle cx="-23.8" cy="-10.47" r="4.3" fill="#ffffff" fill-opacity="0.39"/>
+<circle cx="-15.56" cy="-6.85" r="4.7" fill="#ffffff" fill-opacity="0.49"/>
+<circle cx="-9.15" cy="-4.03" r="5" fill="#ffffff" fill-opacity="0.60"/>
+<circle cx="-3.66" cy="-1.61" r="5.2" fill="#ffffff" fill-opacity="0.74"/>
+<circle r="16" fill="url(#cometGlow)"/>
+<circle r="5.0" fill="#ffffff" fill-opacity="0.92"/>
+<circle r="2.8" fill="#ffffff"/>
+<text x="15" y="4" text-anchor="start" font-size="9.8" font-weight="600" letter-spacing="0.4" fill="#ffffff" paint-order="stroke" stroke="#000000" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round">
+A-Perm-Public
 </text>
 </g></a>
 <a href="https://github.com/Shadow-Monarch-33/github-solar-system/commit/a9141df98c11b49d6b2d18f0392ef8c50ee37f96" target="_blank" rel="noopener">
@@ -377,8 +462,8 @@ Ruby
 <title>
 github-solar-system
 </title>
-<animateTransform attributeName="transform" type="translate" dur="26.6s" begin="0s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0;0.34;1" values="-194.63 64.59;-194.63 64.59;1328.04 738.2;1328.04 738.2"/>
-<animate attributeName="opacity" dur="26.6s" begin="0s" repeatCount="indefinite" keyTimes="0;0;0.04;0.3;0.34;1" values="0;0;1;1;0;0"/>
+<animateTransform attributeName="transform" type="translate" dur="26.6s" begin="0s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.39;0.73;1" values="-194.63 64.59;-194.63 64.59;1328.04 738.2;1328.04 738.2"/>
+<animate attributeName="opacity" dur="26.6s" begin="0s" repeatCount="indefinite" keyTimes="0;0.39;0.43;0.7;0.73;1" values="0;0;1;1;0;0"/>
 <circle cx="-106.08" cy="-46.93" r="1.2" fill="#ffffff" fill-opacity="0.03"/>
 <circle cx="-91.45" cy="-40.46" r="1.5" fill="#ffffff" fill-opacity="0.05"/>
 <circle cx="-78.65" cy="-34.79" r="1.9" fill="#ffffff" fill-opacity="0.08"/>
@@ -397,13 +482,38 @@ github-solar-system
 github-solar-system
 </text>
 </g></a>
+<a href="https://github.com/Shadow-Monarch-33/A-Perm-Public/commit/a4cbb0868e9345b4d43b4296352f9bd55a6c7186" target="_blank" rel="noopener">
+<g class="comet" transform="translate(-194.15 130.09)" opacity="0">
+<title>
+A-Perm-Public
+</title>
+<animateTransform attributeName="transform" type="translate" dur="26.6s" begin="0s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.53;0.86;1" values="-194.15 130.09;-194.15 130.09;1287.87 659.66;1287.87 659.66"/>
+<animate attributeName="opacity" dur="26.6s" begin="0s" repeatCount="indefinite" keyTimes="0;0.53;0.56;0.83;0.86;1" values="0;0;1;1;0;0"/>
+<circle cx="-109.24" cy="-39.03" r="1.2" fill="#ffffff" fill-opacity="0.03"/>
+<circle cx="-94.17" cy="-33.65" r="1.5" fill="#ffffff" fill-opacity="0.05"/>
+<circle cx="-80.99" cy="-28.94" r="1.9" fill="#ffffff" fill-opacity="0.08"/>
+<circle cx="-67.8" cy="-24.23" r="2.3" fill="#ffffff" fill-opacity="0.12"/>
+<circle cx="-55.56" cy="-19.85" r="2.8" fill="#ffffff" fill-opacity="0.17"/>
+<circle cx="-44.26" cy="-15.82" r="3.3" fill="#ffffff" fill-opacity="0.23"/>
+<circle cx="-33.9" cy="-12.11" r="3.8" fill="#ffffff" fill-opacity="0.30"/>
+<circle cx="-24.48" cy="-8.75" r="4.3" fill="#ffffff" fill-opacity="0.39"/>
+<circle cx="-16.01" cy="-5.72" r="4.7" fill="#ffffff" fill-opacity="0.49"/>
+<circle cx="-9.42" cy="-3.36" r="5" fill="#ffffff" fill-opacity="0.60"/>
+<circle cx="-3.77" cy="-1.35" r="5.2" fill="#ffffff" fill-opacity="0.74"/>
+<circle r="16" fill="url(#cometGlow)"/>
+<circle r="5.0" fill="#ffffff" fill-opacity="0.92"/>
+<circle r="2.8" fill="#ffffff"/>
+<text x="15" y="4" text-anchor="start" font-size="9.8" font-weight="600" letter-spacing="0.4" fill="#ffffff" paint-order="stroke" stroke="#000000" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round">
+A-Perm-Public
+</text>
+</g></a>
 <a href="https://github.com/Shadow-Monarch-33/github-solar-system/commit/fa504f48cb8718eb09c78c96b80a802e443fb8f2" target="_blank" rel="noopener">
-<g class="comet" transform="translate(-160.37 125.78)" opacity="0">
+<g class="comet" transform="translate(-160.37 198.44)" opacity="0">
 <title>
 github-solar-system
 </title>
-<animateTransform attributeName="transform" type="translate" dur="26.6s" begin="0s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.13;0.47;1" values="-160.37 125.78;-160.37 125.78;1313.5 698;1313.5 698"/>
-<animate attributeName="opacity" dur="26.6s" begin="0s" repeatCount="indefinite" keyTimes="0;0.13;0.17;0.43;0.47;1" values="0;0;1;1;0;0"/>
+<animateTransform attributeName="transform" type="translate" dur="26.6s" begin="0s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.66;1;1" values="-160.37 198.44;-160.37 198.44;1313.5 770.66;1313.5 770.66"/>
+<animate attributeName="opacity" dur="26.6s" begin="0s" repeatCount="indefinite" keyTimes="0;0.66;0.69;0.96;1;1" values="0;0;1;1;0;0"/>
 <circle cx="-108.14" cy="-41.98" r="1.2" fill="#ffffff" fill-opacity="0.03"/>
 <circle cx="-93.22" cy="-36.19" r="1.5" fill="#ffffff" fill-opacity="0.05"/>
 <circle cx="-80.17" cy="-31.13" r="1.9" fill="#ffffff" fill-opacity="0.08"/>
@@ -415,106 +525,6 @@ github-solar-system
 <circle cx="-15.85" cy="-6.15" r="4.7" fill="#ffffff" fill-opacity="0.49"/>
 <circle cx="-9.32" cy="-3.62" r="5" fill="#ffffff" fill-opacity="0.60"/>
 <circle cx="-3.73" cy="-1.45" r="5.2" fill="#ffffff" fill-opacity="0.74"/>
-<circle r="16" fill="url(#cometGlow)"/>
-<circle r="5.0" fill="#ffffff" fill-opacity="0.92"/>
-<circle r="2.8" fill="#ffffff"/>
-<text x="15" y="4" text-anchor="start" font-size="9.8" font-weight="600" letter-spacing="0.4" fill="#ffffff" paint-order="stroke" stroke="#000000" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round">
-github-solar-system
-</text>
-</g></a>
-<a href="https://github.com/Shadow-Monarch-33/github-solar-system/commit/5d9d82509ece53aabdef89af06db188fab6a7d98" target="_blank" rel="noopener">
-<g class="comet" transform="translate(-177.53 233.45)" opacity="0">
-<title>
-github-solar-system
-</title>
-<animateTransform attributeName="transform" type="translate" dur="26.6s" begin="0s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.26;0.6;1" values="-177.53 233.45;-177.53 233.45;1337.24 724.18;1337.24 724.18"/>
-<animate attributeName="opacity" dur="26.6s" begin="0s" repeatCount="indefinite" keyTimes="0;0.26;0.3;0.57;0.6;1" values="0;0;1;1;0;0"/>
-<circle cx="-110.35" cy="-35.75" r="1.2" fill="#ffffff" fill-opacity="0.03"/>
-<circle cx="-95.13" cy="-30.82" r="1.5" fill="#ffffff" fill-opacity="0.05"/>
-<circle cx="-81.81" cy="-26.5" r="1.9" fill="#ffffff" fill-opacity="0.08"/>
-<circle cx="-68.5" cy="-22.19" r="2.3" fill="#ffffff" fill-opacity="0.12"/>
-<circle cx="-56.13" cy="-18.18" r="2.8" fill="#ffffff" fill-opacity="0.17"/>
-<circle cx="-44.71" cy="-14.49" r="3.3" fill="#ffffff" fill-opacity="0.23"/>
-<circle cx="-34.25" cy="-11.09" r="3.8" fill="#ffffff" fill-opacity="0.30"/>
-<circle cx="-24.73" cy="-8.01" r="4.3" fill="#ffffff" fill-opacity="0.39"/>
-<circle cx="-16.17" cy="-5.24" r="4.7" fill="#ffffff" fill-opacity="0.49"/>
-<circle cx="-9.51" cy="-3.08" r="5" fill="#ffffff" fill-opacity="0.60"/>
-<circle cx="-3.81" cy="-1.23" r="5.2" fill="#ffffff" fill-opacity="0.74"/>
-<circle r="16" fill="url(#cometGlow)"/>
-<circle r="5.0" fill="#ffffff" fill-opacity="0.92"/>
-<circle r="2.8" fill="#ffffff"/>
-<text x="15" y="4" text-anchor="start" font-size="9.8" font-weight="600" letter-spacing="0.4" fill="#ffffff" paint-order="stroke" stroke="#000000" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round">
-github-solar-system
-</text>
-</g></a>
-<a href="https://github.com/Shadow-Monarch-33/github-solar-system/commit/d0d57bda89d2e66994604001b9b147a99b371a00" target="_blank" rel="noopener">
-<g class="comet" transform="translate(-168.79 36.86)" opacity="0">
-<title>
-github-solar-system
-</title>
-<animateTransform attributeName="transform" type="translate" dur="26.6s" begin="0s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.39;0.73;1" values="-168.79 36.86;-168.79 36.86;1349.28 493.3;1349.28 493.3"/>
-<animate attributeName="opacity" dur="26.6s" begin="0s" repeatCount="indefinite" keyTimes="0;0.39;0.43;0.7;0.73;1" values="0;0;1;1;0;0"/>
-<circle cx="-111.09" cy="-33.4" r="1.2" fill="#ffffff" fill-opacity="0.03"/>
-<circle cx="-95.76" cy="-28.79" r="1.5" fill="#ffffff" fill-opacity="0.05"/>
-<circle cx="-82.36" cy="-24.76" r="1.9" fill="#ffffff" fill-opacity="0.08"/>
-<circle cx="-68.95" cy="-20.73" r="2.3" fill="#ffffff" fill-opacity="0.12"/>
-<circle cx="-56.5" cy="-16.99" r="2.8" fill="#ffffff" fill-opacity="0.17"/>
-<circle cx="-45.01" cy="-13.53" r="3.3" fill="#ffffff" fill-opacity="0.23"/>
-<circle cx="-34.48" cy="-10.37" r="3.8" fill="#ffffff" fill-opacity="0.30"/>
-<circle cx="-24.9" cy="-7.49" r="4.3" fill="#ffffff" fill-opacity="0.39"/>
-<circle cx="-16.28" cy="-4.89" r="4.7" fill="#ffffff" fill-opacity="0.49"/>
-<circle cx="-9.58" cy="-2.88" r="5" fill="#ffffff" fill-opacity="0.60"/>
-<circle cx="-3.83" cy="-1.15" r="5.2" fill="#ffffff" fill-opacity="0.74"/>
-<circle r="16" fill="url(#cometGlow)"/>
-<circle r="5.0" fill="#ffffff" fill-opacity="0.92"/>
-<circle r="2.8" fill="#ffffff"/>
-<text x="15" y="4" text-anchor="start" font-size="9.8" font-weight="600" letter-spacing="0.4" fill="#ffffff" paint-order="stroke" stroke="#000000" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round">
-github-solar-system
-</text>
-</g></a>
-<a href="https://github.com/Shadow-Monarch-33/github-solar-system/commit/575c08f1eaa008a9d22374f27bffd251930e2919" target="_blank" rel="noopener">
-<g class="comet" transform="translate(-183.41 148.59)" opacity="0">
-<title>
-github-solar-system
-</title>
-<animateTransform attributeName="transform" type="translate" dur="26.6s" begin="0s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.53;0.86;1" values="-183.41 148.59;-183.41 148.59;1341.73 671.22;1341.73 671.22"/>
-<animate attributeName="opacity" dur="26.6s" begin="0s" repeatCount="indefinite" keyTimes="0;0.53;0.56;0.83;0.86;1" values="0;0;1;1;0;0"/>
-<circle cx="-109.74" cy="-37.6" r="1.2" fill="#ffffff" fill-opacity="0.03"/>
-<circle cx="-94.6" cy="-32.42" r="1.5" fill="#ffffff" fill-opacity="0.05"/>
-<circle cx="-81.36" cy="-27.88" r="1.9" fill="#ffffff" fill-opacity="0.08"/>
-<circle cx="-68.11" cy="-23.34" r="2.3" fill="#ffffff" fill-opacity="0.12"/>
-<circle cx="-55.81" cy="-19.13" r="2.8" fill="#ffffff" fill-opacity="0.17"/>
-<circle cx="-44.46" cy="-15.24" r="3.3" fill="#ffffff" fill-opacity="0.23"/>
-<circle cx="-34.06" cy="-11.67" r="3.8" fill="#ffffff" fill-opacity="0.30"/>
-<circle cx="-24.6" cy="-8.43" r="4.3" fill="#ffffff" fill-opacity="0.39"/>
-<circle cx="-16.08" cy="-5.51" r="4.7" fill="#ffffff" fill-opacity="0.49"/>
-<circle cx="-9.46" cy="-3.24" r="5" fill="#ffffff" fill-opacity="0.60"/>
-<circle cx="-3.78" cy="-1.3" r="5.2" fill="#ffffff" fill-opacity="0.74"/>
-<circle r="16" fill="url(#cometGlow)"/>
-<circle r="5.0" fill="#ffffff" fill-opacity="0.92"/>
-<circle r="2.8" fill="#ffffff"/>
-<text x="15" y="4" text-anchor="start" font-size="9.8" font-weight="600" letter-spacing="0.4" fill="#ffffff" paint-order="stroke" stroke="#000000" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round">
-github-solar-system
-</text>
-</g></a>
-<a href="https://github.com/Shadow-Monarch-33/github-solar-system/commit/dc6c3e56f0397e3ef4e52df90217f230a22b88ac" target="_blank" rel="noopener">
-<g class="comet" transform="translate(-197.29 227.04)" opacity="0">
-<title>
-github-solar-system
-</title>
-<animateTransform attributeName="transform" type="translate" dur="26.6s" begin="0s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.66;1;1" values="-197.29 227.04;-197.29 227.04;1295.56 801.44;1295.56 801.44"/>
-<animate attributeName="opacity" dur="26.6s" begin="0s" repeatCount="indefinite" keyTimes="0;0.66;0.69;0.96;1;1" values="0;0;1;1;0;0"/>
-<circle cx="-108.26" cy="-41.66" r="1.2" fill="#ffffff" fill-opacity="0.03"/>
-<circle cx="-93.33" cy="-35.91" r="1.5" fill="#ffffff" fill-opacity="0.05"/>
-<circle cx="-80.26" cy="-30.88" r="1.9" fill="#ffffff" fill-opacity="0.08"/>
-<circle cx="-67.2" cy="-25.86" r="2.3" fill="#ffffff" fill-opacity="0.12"/>
-<circle cx="-55.06" cy="-21.19" r="2.8" fill="#ffffff" fill-opacity="0.17"/>
-<circle cx="-43.87" cy="-16.88" r="3.3" fill="#ffffff" fill-opacity="0.23"/>
-<circle cx="-33.6" cy="-12.93" r="3.8" fill="#ffffff" fill-opacity="0.30"/>
-<circle cx="-24.27" cy="-9.34" r="4.3" fill="#ffffff" fill-opacity="0.39"/>
-<circle cx="-15.87" cy="-6.1" r="4.7" fill="#ffffff" fill-opacity="0.49"/>
-<circle cx="-9.33" cy="-3.59" r="5" fill="#ffffff" fill-opacity="0.60"/>
-<circle cx="-3.73" cy="-1.44" r="5.2" fill="#ffffff" fill-opacity="0.74"/>
 <circle r="16" fill="url(#cometGlow)"/>
 <circle r="5.0" fill="#ffffff" fill-opacity="0.92"/>
 <circle r="2.8" fill="#ffffff"/>
@@ -524,144 +534,153 @@ github-solar-system
 </g></a>
 </g>
 <g class="static-fallback" display="none">
-<a href="https://github.com/Shadow-Monarch-33?tab=repositories&amp;language=python" target="_blank" rel="noopener">
-<g class="planet-static" transform="translate(564.61 254.71)">
-<title>
-Python
-</title>
-<circle r="27.96" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.07"/>
-<a href="https://github.com/Shadow-Monarch-33/github-solar-system" target="_blank" rel="noopener">
-<g class="moon-static" transform="translate(-25.44 -11.59)">
-<title>
-github-solar-system
-</title>
-<circle r="2.88" fill="#d1dfeb" fill-opacity="0.28"/>
-<circle r="1.25" fill="#d1dfeb" stroke="#e6edf4" stroke-width="0.6" stroke-opacity="0.85"/>
-<circle cx="-0.35" cy="-0.38" r="0.43" fill="#ffffff" fill-opacity="0.85"/>
-</g></a>
-<a href="https://github.com/Shadow-Monarch-33/Axiom-Generative-LLM-Client" target="_blank" rel="noopener">
-<g class="moon-static" transform="translate(11.75 -25.37)">
-<title>
-Axiom-Generative-LLM-Client
-</title>
-<circle r="2.42" fill="#d1dfeb" fill-opacity="0.28"/>
-<circle r="1.05" fill="#d1dfeb" stroke="#e6edf4" stroke-width="0.6" stroke-opacity="0.85"/>
-<circle cx="-0.29" cy="-0.32" r="0.36" fill="#ffffff" fill-opacity="0.85"/>
-</g></a>
-<circle r="49.22" fill="url(#ph0)"/>
-<circle r="21.4" fill="url(#pg0)" stroke="#6895bc" stroke-width="0.7" stroke-opacity="0.32"/>
-<ellipse cx="-5.78" cy="-7.06" rx="7.28" ry="4.28" fill="#ffffff" fill-opacity="0.22"/>
-<path d="M -19.69 4.71 A 21.4 21.4 0 0 0 19.69 4.28" fill="none" stroke="#0d1b28" stroke-width="0.7" stroke-opacity="0.55"/>
-<g class="planet-logo" transform="translate(-12.30 -12.30) scale(1.0254)"><path d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088" fill="#ffffff" fill-opacity="0.95"/></g>
-<a href="https://github.com/Shadow-Monarch-33/Casefile-042" target="_blank" rel="noopener">
-<g class="moon-static" transform="translate(25.25 12)">
-<title>
-Casefile-042
-</title>
-<circle r="2.42" fill="#d1dfeb" fill-opacity="0.28"/>
-<circle r="1.05" fill="#d1dfeb" stroke="#e6edf4" stroke-width="0.6" stroke-opacity="0.85"/>
-<circle cx="-0.29" cy="-0.32" r="0.36" fill="#ffffff" fill-opacity="0.85"/>
-</g></a>
-<a href="https://github.com/Shadow-Monarch-33/Web-Scraper" target="_blank" rel="noopener">
-<g class="moon-static" transform="translate(-14 24.2)">
-<title>
-Web-Scraper
-</title>
-<circle r="2.42" fill="#d1dfeb" fill-opacity="0.28"/>
-<circle r="1.05" fill="#d1dfeb" stroke="#e6edf4" stroke-width="0.6" stroke-opacity="0.85"/>
-<circle cx="-0.29" cy="-0.32" r="0.36" fill="#ffffff" fill-opacity="0.85"/>
-</g></a>
-<text x="0" y="35.89" text-anchor="middle" font-size="12.2" font-weight="600" letter-spacing="0.4" fill="#ffffff" paint-order="stroke" stroke="#000000" stroke-width="2.93" stroke-linejoin="round" stroke-linecap="round">
-Python
-</text>
-</g></a>
 <a href="https://github.com/Shadow-Monarch-33?tab=repositories&amp;language=typescript" target="_blank" rel="noopener">
-<g class="planet-static" transform="translate(897.03 411.75)">
+<g class="planet-static" transform="translate(593.96 250.57)">
 <title>
 TypeScript
 </title>
-<circle r="23.49" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.07"/>
+<circle r="30.34" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.07"/>
+<a href="https://github.com/Shadow-Monarch-33/A-Perm-Public" target="_blank" rel="noopener">
+<g class="moon-static" transform="translate(-28.72 -9.79)">
+<title>
+A-Perm-Public
+</title>
+<circle r="2.62" fill="#d0e0f2" fill-opacity="0.28"/>
+<circle r="1.14" fill="#d0e0f2" stroke="#e5eef8" stroke-width="0.6" stroke-opacity="0.85"/>
+<circle cx="-0.32" cy="-0.34" r="0.39" fill="#ffffff" fill-opacity="0.85"/>
+</g></a>
+<circle r="53.45" fill="url(#ph0)"/>
+<circle r="23.24" fill="url(#pg0)" stroke="#649ad4" stroke-width="0.7" stroke-opacity="0.32"/>
+<ellipse cx="-6.27" cy="-7.67" rx="7.9" ry="4.65" fill="#ffffff" fill-opacity="0.22"/>
+<path d="M -21.38 5.11 A 23.24 23.24 0 0 0 21.38 4.65" fill="none" stroke="#0c1d30" stroke-width="0.7" stroke-opacity="0.55"/>
+<g class="planet-logo" transform="translate(-13.36 -13.36) scale(1.1136)"><path d="M1.125 0C.502 0 0 .502 0 1.125v21.75C0 23.498.502 24 1.125 24h21.75c.623 0 1.125-.502 1.125-1.125V1.125C24 .502 23.498 0 22.875 0zm17.363 9.75c.612 0 1.154.037 1.627.111a6.38 6.38 0 0 1 1.306.34v2.458a3.95 3.95 0 0 0-.643-.361 5.093 5.093 0 0 0-.717-.26 5.453 5.453 0 0 0-1.426-.2c-.3 0-.573.028-.819.086a2.1 2.1 0 0 0-.623.242c-.17.104-.3.229-.393.374a.888.888 0 0 0-.14.49c0 .196.053.373.156.529.104.156.252.304.443.444s.423.276.696.41c.273.135.582.274.926.416.47.197.892.407 1.266.628.374.222.695.473.963.753.268.279.472.598.614.957.142.359.214.776.214 1.253 0 .657-.125 1.21-.373 1.656a3.033 3.033 0 0 1-1.012 1.085 4.38 4.38 0 0 1-1.487.596c-.566.12-1.163.18-1.79.18a9.916 9.916 0 0 1-1.84-.164 5.544 5.544 0 0 1-1.512-.493v-2.63a5.033 5.033 0 0 0 3.237 1.2c.333 0 .624-.03.872-.09.249-.06.456-.144.623-.25.166-.108.29-.234.373-.38a1.023 1.023 0 0 0-.074-1.089 2.12 2.12 0 0 0-.537-.5 5.597 5.597 0 0 0-.807-.444 27.72 27.72 0 0 0-1.007-.436c-.918-.383-1.602-.852-2.053-1.405-.45-.553-.676-1.222-.676-2.005 0-.614.123-1.141.369-1.582.246-.441.58-.804 1.004-1.089a4.494 4.494 0 0 1 1.47-.629 7.536 7.536 0 0 1 1.77-.201zm-15.113.188h9.563v2.166H9.506v9.646H6.789v-9.646H3.375z" fill="#ffffff" fill-opacity="0.95"/></g>
 <a href="https://github.com/Shadow-Monarch-33/PlateCost" target="_blank" rel="noopener">
-<g class="moon-static" transform="translate(-22.4 -7.09)">
+<g class="moon-static" transform="translate(28.93 9.16)">
 <title>
 PlateCost
 </title>
-<circle r="2.42" fill="#d0e0f2" fill-opacity="0.28"/>
-<circle r="1.05" fill="#d0e0f2" stroke="#e5eef8" stroke-width="0.6" stroke-opacity="0.85"/>
-<circle cx="-0.29" cy="-0.32" r="0.36" fill="#ffffff" fill-opacity="0.85"/>
+<circle r="2.62" fill="#d0e0f2" fill-opacity="0.28"/>
+<circle r="1.14" fill="#d0e0f2" stroke="#e5eef8" stroke-width="0.6" stroke-opacity="0.85"/>
+<circle cx="-0.32" cy="-0.34" r="0.39" fill="#ffffff" fill-opacity="0.85"/>
 </g></a>
-<circle r="38.94" fill="url(#ph1)"/>
-<circle r="16.93" fill="url(#pg1)" stroke="#649ad4" stroke-width="0.7" stroke-opacity="0.32"/>
-<ellipse cx="-4.57" cy="-5.59" rx="5.76" ry="3.39" fill="#ffffff" fill-opacity="0.22"/>
-<path d="M -15.58 3.72 A 16.93 16.93 0 0 0 15.58 3.39" fill="none" stroke="#0c1d30" stroke-width="0.7" stroke-opacity="0.55"/>
-<g class="planet-logo" transform="translate(-9.73 -9.73) scale(0.8112)"><path d="M1.125 0C.502 0 0 .502 0 1.125v21.75C0 23.498.502 24 1.125 24h21.75c.623 0 1.125-.502 1.125-1.125V1.125C24 .502 23.498 0 22.875 0zm17.363 9.75c.612 0 1.154.037 1.627.111a6.38 6.38 0 0 1 1.306.34v2.458a3.95 3.95 0 0 0-.643-.361 5.093 5.093 0 0 0-.717-.26 5.453 5.453 0 0 0-1.426-.2c-.3 0-.573.028-.819.086a2.1 2.1 0 0 0-.623.242c-.17.104-.3.229-.393.374a.888.888 0 0 0-.14.49c0 .196.053.373.156.529.104.156.252.304.443.444s.423.276.696.41c.273.135.582.274.926.416.47.197.892.407 1.266.628.374.222.695.473.963.753.268.279.472.598.614.957.142.359.214.776.214 1.253 0 .657-.125 1.21-.373 1.656a3.033 3.033 0 0 1-1.012 1.085 4.38 4.38 0 0 1-1.487.596c-.566.12-1.163.18-1.79.18a9.916 9.916 0 0 1-1.84-.164 5.544 5.544 0 0 1-1.512-.493v-2.63a5.033 5.033 0 0 0 3.237 1.2c.333 0 .624-.03.872-.09.249-.06.456-.144.623-.25.166-.108.29-.234.373-.38a1.023 1.023 0 0 0-.074-1.089 2.12 2.12 0 0 0-.537-.5 5.597 5.597 0 0 0-.807-.444 27.72 27.72 0 0 0-1.007-.436c-.918-.383-1.602-.852-2.053-1.405-.45-.553-.676-1.222-.676-2.005 0-.614.123-1.141.369-1.582.246-.441.58-.804 1.004-1.089a4.494 4.494 0 0 1 1.47-.629 7.536 7.536 0 0 1 1.77-.201zm-15.113.188h9.563v2.166H9.506v9.646H6.789v-9.646H3.375z" fill="#ffffff" fill-opacity="0.95"/></g>
-<text x="0" y="29.86" text-anchor="middle" font-size="12.2" font-weight="600" letter-spacing="0.4" fill="#ffffff" paint-order="stroke" stroke="#000000" stroke-width="2.93" stroke-linejoin="round" stroke-linecap="round">
+<text x="0" y="38.24" text-anchor="middle" font-size="12.2" font-weight="600" letter-spacing="0.4" fill="#ffffff" paint-order="stroke" stroke="#000000" stroke-width="2.93" stroke-linejoin="round" stroke-linecap="round">
 TypeScript
 </text>
 </g></a>
-<a href="https://github.com/Shadow-Monarch-33?tab=repositories&amp;language=ruby" target="_blank" rel="noopener">
-<g class="planet-static" transform="translate(203.92 449.11)">
+<a href="https://github.com/Shadow-Monarch-33?tab=repositories&amp;language=python" target="_blank" rel="noopener">
+<g class="planet-static" transform="translate(924.28 388.8)">
 <title>
-Ruby
+Python
 </title>
-<circle r="13.68" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.07"/>
-<circle r="16.38" fill="url(#ph2)"/>
-<circle r="7.12" fill="url(#pg2)" stroke="#945050" stroke-width="0.7" stroke-opacity="0.32"/>
-<ellipse cx="-1.92" cy="-2.35" rx="2.42" ry="1.42" fill="#ffffff" fill-opacity="0.22"/>
-<path d="M -6.55 1.57 A 7.12 7.12 0 0 0 6.55 1.42" fill="none" stroke="#1b0505" stroke-width="0.7" stroke-opacity="0.55"/>
-<g class="planet-logo" transform="translate(-4.09 -4.09) scale(0.3412)"><path d="M20.156.083c3.033.525 3.893 2.598 3.829 4.77L24 4.822 22.635 22.71 4.89 23.926h.016C3.433 23.864.15 23.729 0 19.139l1.645-3 2.819 6.586.503 1.172 2.805-9.144-.03.007.016-.03 9.255 2.956-1.396-5.431-.99-3.9 8.82-.569-.615-.51L16.5 2.114 20.159.073l-.003.01zM0 19.089zM5.13 5.073c3.561-3.533 8.157-5.621 9.922-3.84 1.762 1.777-.105 6.105-3.673 9.636-3.563 3.532-8.103 5.734-9.864 3.957-1.766-1.777.045-6.217 3.612-9.75l.003-.003z" fill="#ffffff" fill-opacity="0.95"/></g>
-<a href="https://github.com/Shadow-Monarch-33/Slack-Bot" target="_blank" rel="noopener">
-<g class="moon-static" transform="translate(-5.74 12.42)">
-<title>
-Slack-Bot
-</title>
-<circle r="2.42" fill="#decaca" fill-opacity="0.28"/>
-<circle r="1.05" fill="#decaca" stroke="#ede2e2" stroke-width="0.6" stroke-opacity="0.85"/>
-<circle cx="-0.29" cy="-0.32" r="0.36" fill="#ffffff" fill-opacity="0.85"/>
-</g></a>
-<text x="0" y="16.61" text-anchor="middle" font-size="8.85" font-weight="600" letter-spacing="0.4" fill="#ffffff" paint-order="stroke" stroke="#000000" stroke-width="2.12" stroke-linejoin="round" stroke-linecap="round">
-Ruby
-</text>
-</g></a>
-<a href="https://github.com/Shadow-Monarch-33/github-solar-system/commit/a9141df98c11b49d6b2d18f0392ef8c50ee37f96" target="_blank" rel="noopener">
-<g class="comet-static" transform="translate(984 108)">
+<circle r="19.3" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.07"/>
+<a href="https://github.com/Shadow-Monarch-33/github-solar-system" target="_blank" rel="noopener">
+<g class="moon-static" transform="translate(-17.56 -8)">
 <title>
 github-solar-system
 </title>
-<circle cx="-106.08" cy="-46.93" r="1.2" fill="#ffffff" fill-opacity="0.03"/>
-<circle cx="-91.45" cy="-40.46" r="1.5" fill="#ffffff" fill-opacity="0.05"/>
-<circle cx="-78.65" cy="-34.79" r="1.9" fill="#ffffff" fill-opacity="0.08"/>
-<circle cx="-65.84" cy="-29.13" r="2.3" fill="#ffffff" fill-opacity="0.12"/>
-<circle cx="-53.96" cy="-23.87" r="2.8" fill="#ffffff" fill-opacity="0.17"/>
-<circle cx="-42.98" cy="-19.01" r="3.3" fill="#ffffff" fill-opacity="0.23"/>
-<circle cx="-32.92" cy="-14.56" r="3.8" fill="#ffffff" fill-opacity="0.30"/>
-<circle cx="-23.78" cy="-10.52" r="4.3" fill="#ffffff" fill-opacity="0.39"/>
-<circle cx="-15.55" cy="-6.88" r="4.7" fill="#ffffff" fill-opacity="0.49"/>
-<circle cx="-9.15" cy="-4.05" r="5" fill="#ffffff" fill-opacity="0.60"/>
-<circle cx="-3.66" cy="-1.62" r="5.2" fill="#ffffff" fill-opacity="0.74"/>
+<circle r="3.13" fill="#d1dfeb" fill-opacity="0.28"/>
+<circle r="1.36" fill="#d1dfeb" stroke="#e6edf4" stroke-width="0.6" stroke-opacity="0.85"/>
+<circle cx="-0.38" cy="-0.41" r="0.46" fill="#ffffff" fill-opacity="0.85"/>
+</g></a>
+<a href="https://github.com/Shadow-Monarch-33/Axiom-Generative-LLM-Client" target="_blank" rel="noopener">
+<g class="moon-static" transform="translate(8.11 -17.51)">
+<title>
+Axiom-Generative-LLM-Client
+</title>
+<circle r="2.62" fill="#d1dfeb" fill-opacity="0.28"/>
+<circle r="1.14" fill="#d1dfeb" stroke="#e6edf4" stroke-width="0.6" stroke-opacity="0.85"/>
+<circle cx="-0.32" cy="-0.34" r="0.39" fill="#ffffff" fill-opacity="0.85"/>
+</g></a>
+<circle r="28.06" fill="url(#ph1)"/>
+<circle r="12.2" fill="url(#pg1)" stroke="#6895bc" stroke-width="0.7" stroke-opacity="0.32"/>
+<ellipse cx="-3.29" cy="-4.03" rx="4.15" ry="2.44" fill="#ffffff" fill-opacity="0.22"/>
+<path d="M -11.22 2.68 A 12.2 12.2 0 0 0 11.22 2.44" fill="none" stroke="#0d1b28" stroke-width="0.7" stroke-opacity="0.55"/>
+<g class="planet-logo" transform="translate(-7.01 -7.01) scale(0.5846)"><path d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088" fill="#ffffff" fill-opacity="0.95"/></g>
+<a href="https://github.com/Shadow-Monarch-33/Casefile-042" target="_blank" rel="noopener">
+<g class="moon-static" transform="translate(17.43 8.29)">
+<title>
+Casefile-042
+</title>
+<circle r="2.62" fill="#d1dfeb" fill-opacity="0.28"/>
+<circle r="1.14" fill="#d1dfeb" stroke="#e6edf4" stroke-width="0.6" stroke-opacity="0.85"/>
+<circle cx="-0.32" cy="-0.34" r="0.39" fill="#ffffff" fill-opacity="0.85"/>
+</g></a>
+<a href="https://github.com/Shadow-Monarch-33/Web-Scraper" target="_blank" rel="noopener">
+<g class="moon-static" transform="translate(-9.66 16.71)">
+<title>
+Web-Scraper
+</title>
+<circle r="2.62" fill="#d1dfeb" fill-opacity="0.28"/>
+<circle r="1.14" fill="#d1dfeb" stroke="#e6edf4" stroke-width="0.6" stroke-opacity="0.85"/>
+<circle cx="-0.32" cy="-0.34" r="0.39" fill="#ffffff" fill-opacity="0.85"/>
+</g></a>
+<text x="0" y="23.47" text-anchor="middle" font-size="10.88" font-weight="600" letter-spacing="0.4" fill="#ffffff" paint-order="stroke" stroke="#000000" stroke-width="2.61" stroke-linejoin="round" stroke-linecap="round">
+Python
+</text>
+</g></a>
+<a href="https://github.com/Shadow-Monarch-33?tab=repositories&amp;language=ruby" target="_blank" rel="noopener">
+<g class="planet-static" transform="translate(203.96 449.1)">
+<title>
+Ruby
+</title>
+<circle r="13.43" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.07"/>
+<circle r="14.56" fill="url(#ph2)"/>
+<circle r="6.33" fill="url(#pg2)" stroke="#945050" stroke-width="0.7" stroke-opacity="0.32"/>
+<ellipse cx="-1.71" cy="-2.09" rx="2.15" ry="1.27" fill="#ffffff" fill-opacity="0.22"/>
+<path d="M -5.82 1.39 A 6.33 6.33 0 0 0 5.82 1.27" fill="none" stroke="#1b0505" stroke-width="0.7" stroke-opacity="0.55"/>
+<g class="planet-logo" transform="translate(-3.64 -3.64) scale(0.3033)"><path d="M20.156.083c3.033.525 3.893 2.598 3.829 4.77L24 4.822 22.635 22.71 4.89 23.926h.016C3.433 23.864.15 23.729 0 19.139l1.645-3 2.819 6.586.503 1.172 2.805-9.144-.03.007.016-.03 9.255 2.956-1.396-5.431-.99-3.9 8.82-.569-.615-.51L16.5 2.114 20.159.073l-.003.01zM0 19.089zM5.13 5.073c3.561-3.533 8.157-5.621 9.922-3.84 1.762 1.777-.105 6.105-3.673 9.636-3.563 3.532-8.103 5.734-9.864 3.957-1.766-1.777.045-6.217 3.612-9.75l.003-.003z" fill="#ffffff" fill-opacity="0.95"/></g>
+<a href="https://github.com/Shadow-Monarch-33/Slack-Bot" target="_blank" rel="noopener">
+<g class="moon-static" transform="translate(-5.64 12.19)">
+<title>
+Slack-Bot
+</title>
+<circle r="2.62" fill="#decaca" fill-opacity="0.28"/>
+<circle r="1.14" fill="#decaca" stroke="#ede2e2" stroke-width="0.6" stroke-opacity="0.85"/>
+<circle cx="-0.32" cy="-0.34" r="0.39" fill="#ffffff" fill-opacity="0.85"/>
+</g></a>
+<text x="0" y="15.55" text-anchor="middle" font-size="8.53" font-weight="600" letter-spacing="0.4" fill="#ffffff" paint-order="stroke" stroke="#000000" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round">
+Ruby
+</text>
+</g></a>
+<a href="https://github.com/Shadow-Monarch-33/A-Perm-Public/commit/9937bfc7ff9cbef7034b3a6d008338f731e72262" target="_blank" rel="noopener">
+<g class="comet-static" transform="translate(984 108)">
+<title>
+A-Perm-Public
+</title>
+<circle cx="-106.15" cy="-46.77" r="1.2" fill="#ffffff" fill-opacity="0.03"/>
+<circle cx="-91.51" cy="-40.32" r="1.5" fill="#ffffff" fill-opacity="0.05"/>
+<circle cx="-78.7" cy="-34.67" r="1.9" fill="#ffffff" fill-opacity="0.08"/>
+<circle cx="-65.89" cy="-29.03" r="2.3" fill="#ffffff" fill-opacity="0.12"/>
+<circle cx="-53.99" cy="-23.79" r="2.8" fill="#ffffff" fill-opacity="0.17"/>
+<circle cx="-43.01" cy="-18.95" r="3.3" fill="#ffffff" fill-opacity="0.23"/>
+<circle cx="-32.94" cy="-14.51" r="3.8" fill="#ffffff" fill-opacity="0.30"/>
+<circle cx="-23.79" cy="-10.48" r="4.3" fill="#ffffff" fill-opacity="0.39"/>
+<circle cx="-15.56" cy="-6.85" r="4.7" fill="#ffffff" fill-opacity="0.49"/>
+<circle cx="-9.15" cy="-4.03" r="5" fill="#ffffff" fill-opacity="0.60"/>
+<circle cx="-3.66" cy="-1.61" r="5.2" fill="#ffffff" fill-opacity="0.74"/>
 <circle r="16" fill="url(#cometGlow)"/>
 <circle r="5.0" fill="#ffffff" fill-opacity="0.92"/>
 <circle r="2.8" fill="#ffffff"/>
 <text x="15" y="4" text-anchor="start" font-size="9.8" font-weight="600" letter-spacing="0.4" fill="#ffffff" paint-order="stroke" stroke="#000000" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round">
-github-solar-system
+A-Perm-Public
 </text>
 </g></a>
-<a href="https://github.com/Shadow-Monarch-33/github-solar-system/commit/fa504f48cb8718eb09c78c96b80a802e443fb8f2" target="_blank" rel="noopener">
+<a href="https://github.com/Shadow-Monarch-33/github-solar-system/commit/99812b9a5997b40b4ca73baaf3f0c2892e5f5a2c" target="_blank" rel="noopener">
 <g class="comet-static" transform="translate(216 553.5)">
 <title>
 github-solar-system
 </title>
-<circle cx="-108.14" cy="-41.98" r="1.2" fill="#ffffff" fill-opacity="0.03"/>
-<circle cx="-93.22" cy="-36.19" r="1.5" fill="#ffffff" fill-opacity="0.05"/>
-<circle cx="-80.17" cy="-31.13" r="1.9" fill="#ffffff" fill-opacity="0.08"/>
-<circle cx="-67.12" cy="-26.06" r="2.3" fill="#ffffff" fill-opacity="0.12"/>
-<circle cx="-55" cy="-21.35" r="2.8" fill="#ffffff" fill-opacity="0.17"/>
-<circle cx="-43.81" cy="-17.01" r="3.3" fill="#ffffff" fill-opacity="0.23"/>
-<circle cx="-33.56" cy="-13.03" r="3.8" fill="#ffffff" fill-opacity="0.30"/>
-<circle cx="-24.24" cy="-9.41" r="4.3" fill="#ffffff" fill-opacity="0.39"/>
-<circle cx="-15.85" cy="-6.15" r="4.7" fill="#ffffff" fill-opacity="0.49"/>
-<circle cx="-9.32" cy="-3.62" r="5" fill="#ffffff" fill-opacity="0.60"/>
-<circle cx="-3.73" cy="-1.45" r="5.2" fill="#ffffff" fill-opacity="0.74"/>
+<circle cx="-107.81" cy="-42.81" r="1.2" fill="#ffffff" fill-opacity="0.03"/>
+<circle cx="-92.94" cy="-36.91" r="1.5" fill="#ffffff" fill-opacity="0.05"/>
+<circle cx="-79.93" cy="-31.74" r="1.9" fill="#ffffff" fill-opacity="0.08"/>
+<circle cx="-66.92" cy="-26.57" r="2.3" fill="#ffffff" fill-opacity="0.12"/>
+<circle cx="-54.83" cy="-21.78" r="2.8" fill="#ffffff" fill-opacity="0.17"/>
+<circle cx="-43.68" cy="-17.35" r="3.3" fill="#ffffff" fill-opacity="0.23"/>
+<circle cx="-33.46" cy="-13.29" r="3.8" fill="#ffffff" fill-opacity="0.30"/>
+<circle cx="-24.16" cy="-9.6" r="4.3" fill="#ffffff" fill-opacity="0.39"/>
+<circle cx="-15.8" cy="-6.27" r="4.7" fill="#ffffff" fill-opacity="0.49"/>
+<circle cx="-9.29" cy="-3.69" r="5" fill="#ffffff" fill-opacity="0.60"/>
+<circle cx="-3.72" cy="-1.48" r="5.2" fill="#ffffff" fill-opacity="0.74"/>
 <circle r="16" fill="url(#cometGlow)"/>
 <circle r="5.0" fill="#ffffff" fill-opacity="0.92"/>
 <circle r="2.8" fill="#ffffff"/>
